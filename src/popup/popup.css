@@ -1,0 +1,7 @@
+body { width: 300px; padding: 12px; }
+header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+section { margin-bottom: 14px; }
+.current { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 28px; }
+#current-default { min-width: 0; }
+footer { border-top: 1px solid var(--border); padding-top: 8px; }
+body.disabled section { opacity: .55; }

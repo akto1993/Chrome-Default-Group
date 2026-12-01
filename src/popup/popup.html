@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../common/style.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1 data-i18n="extShortName"></h1>
+    <label class="switch" data-i18n-title="enabledLabel">
+      <input type="checkbox" id="enabled">
+      <span class="track"></span>
+    </label>
+  </header>
+
+  <section>
+    <h2 data-i18n="defaultGroupHeading"></h2>
+    <div class="current">
+      <div id="current-default"></div>
+      <button id="clear" data-i18n="clearDefault"></button>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-i18n="groupsInWindowHeading"></h2>
+    <ul class="group-list" id="groups"></ul>
+    <p class="muted" id="no-groups" hidden data-i18n="noGroupsInWindow"></p>
+  </section>
+
+  <footer>
+    <a href="#" id="open-options" data-i18n="openOptions"></a>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

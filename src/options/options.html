@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="optionsTitle"></title>
+  <link rel="stylesheet" href="../common/style.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1 data-i18n="optionsTitle"></h1>
+
+    <section>
+      <label class="switch">
+        <input type="checkbox" id="enabled">
+        <span class="track"></span>
+        <span data-i18n="enabledLabel"></span>
+      </label>
+    </section>
+
+    <section>
+      <h2 data-i18n="defaultGroupHeading"></h2>
+      <div class="current">
+        <div id="current-default"></div>
+        <button id="clear" data-i18n="clearDefault"></button>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="openGroupsHeading"></h2>
+      <ul class="group-list" id="groups"></ul>
+      <p class="muted" id="no-groups" hidden data-i18n="noOpenGroups"></p>
+    </section>
+
+    <section>
+      <h2 data-i18n="manualHeading"></h2>
+      <form id="manual">
+        <label>
+          <span data-i18n="groupNameLabel"></span>
+          <input type="text" id="title" maxlength="100" data-i18n-placeholder="groupNamePlaceholder">
+        </label>
+        <fieldset>
+          <legend data-i18n="groupColorLabel"></legend>
+          <div id="colors" class="colors"></div>
+        </fieldset>
+        <button type="submit" class="primary" data-i18n="save"></button>
+      </form>
+    </section>
+
+    <section class="help">
+      <h2 data-i18n="howItWorksHeading"></h2>
+      <ul>
+        <li data-i18n="help1"></li>
+        <li data-i18n="help2"></li>
+        <li data-i18n="help3"></li>
+        <li data-i18n="help4"></li>
+        <li data-i18n="help5"></li>
+      </ul>
+    </section>
+  </main>
+
+  <script type="module" src="options.js"></script>
+</body>
+</html>

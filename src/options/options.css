@@ -1,0 +1,25 @@
+main { max-width: 560px; margin: 0 auto; padding: 32px 20px; }
+h1 { font-size: 20px; margin-bottom: 20px; }
+section { margin-bottom: 26px; }
+.current { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 30px; }
+
+form { display: grid; gap: 12px; justify-items: start; }
+form label { display: grid; gap: 4px; width: 100%; }
+input[type="text"] {
+  font: inherit; color: var(--fg); background: var(--bg);
+  border: 1px solid var(--border); border-radius: 6px; padding: 6px 8px; width: 100%;
+}
+fieldset { border: 0; margin: 0; padding: 0; }
+legend { padding: 0; margin-bottom: 6px; }
+.colors { display: flex; flex-wrap: wrap; gap: 8px; }
+.colors label { display: block; width: auto; cursor: pointer; }
+.colors input { position: absolute; opacity: 0; pointer-events: none; }
+.colors .swatch {
+  display: block; width: 26px; height: 26px; border-radius: 50%;
+  border: 3px solid transparent; outline: 2px solid transparent;
+}
+.colors input:checked + .swatch { border-color: var(--bg); outline-color: var(--fg); }
+.colors input:focus-visible + .swatch { outline-color: var(--accent); }
+
+.help ul { margin: 0; padding-left: 18px; color: var(--muted); }
+.help li { margin-bottom: 4px; }

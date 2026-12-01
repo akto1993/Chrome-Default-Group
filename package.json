@@ -1,0 +1,13 @@
+{
+  "name": "chrome-default-group",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chromium extension that adds new tabs to a default tab group.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 test/"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^25.19.0"
+  }
+}

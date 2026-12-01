@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "Default Tab Group"
+  },
+  "extShortName": {
+    "message": "Default Tab Group"
+  },
+  "extDescription": {
+    "message": "Adds new tabs to a default tab group, or to the group you are currently working in."
+  },
+  "enabledLabel": {
+    "message": "Enabled"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "Default group"
+  },
+  "noDefaultGroup": {
+    "message": "Not set"
+  },
+  "clearDefault": {
+    "message": "Clear"
+  },
+  "groupsInWindowHeading": {
+    "message": "Groups in this window"
+  },
+  "noGroupsInWindow": {
+    "message": "There are no tab groups in this window."
+  },
+  "setAsDefault": {
+    "message": "Set as default"
+  },
+  "isDefault": {
+    "message": "Default"
+  },
+  "untitledGroup": {
+    "message": "(untitled)"
+  },
+  "openOptions": {
+    "message": "Settings"
+  },
+  "optionsTitle": {
+    "message": "Default Tab Group – settings"
+  },
+  "openGroupsHeading": {
+    "message": "Open groups"
+  },
+  "noOpenGroups": {
+    "message": "There are no open tab groups."
+  },
+  "manualHeading": {
+    "message": "Set manually"
+  },
+  "groupNameLabel": {
+    "message": "Group name"
+  },
+  "groupNamePlaceholder": {
+    "message": "e.g. Work"
+  },
+  "groupColorLabel": {
+    "message": "Group colour"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "howItWorksHeading": {
+    "message": "How it works"
+  },
+  "help1": {
+    "message": "The default group is recognised by its name and colour. If it does not exist in a window, it is created there."
+  },
+  "help2": {
+    "message": "A new tab (Ctrl+T, the + button) joins the group of the active tab; if the active tab is not in a group, it goes to the default group."
+  },
+  "help3": {
+    "message": "Links opened in a new tab and “New tab to the right” stay in the group where you used them; outside a group they go to the default group."
+  },
+  "help4": {
+    "message": "Links opened from other applications go to the default group. Restored tabs and sessions are left as they were."
+  },
+  "help5": {
+    "message": "You can also set the default group by right-clicking a page or the extension icon."
+  },
+  "menuSetDefault": {
+    "message": "Set this tab's group as default"
+  },
+  "tabNotInGroup": {
+    "message": "This tab is not in a group"
+  },
+  "defaultGroupSet": {
+    "message": "Default group set"
+  },
+  "color_grey": {
+    "message": "Grey"
+  },
+  "color_blue": {
+    "message": "Blue"
+  },
+  "color_red": {
+    "message": "Red"
+  },
+  "color_yellow": {
+    "message": "Yellow"
+  },
+  "color_green": {
+    "message": "Green"
+  },
+  "color_pink": {
+    "message": "Pink"
+  },
+  "color_purple": {
+    "message": "Purple"
+  },
+  "color_cyan": {
+    "message": "Cyan"
+  },
+  "color_orange": {
+    "message": "Orange"
+  }
+}
