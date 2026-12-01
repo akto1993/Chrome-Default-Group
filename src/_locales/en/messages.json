@@ -75,10 +75,10 @@
     "message": "A new tab (Ctrl+T, the + button) joins the group of the active tab; if the active tab is not in a group, it goes to the default group."
   },
   "help3": {
-    "message": "Links opened in a new tab and “New tab to the right” stay in the group where you used them; outside a group they go to the default group."
+    "message": "Links opened in a new tab and “New tab to the right” stay where the source tab is – in the same group or without a group."
   },
   "help4": {
-    "message": "Links opened from other applications go to the default group. Restored tabs and sessions are left as they were."
+    "message": "Links opened from other applications go to the default group. Restored tabs and sessions, and the empty tab created after collapsing all groups, are left as they are."
   },
   "help5": {
     "message": "You can also set the default group by right-clicking a page or the extension icon."

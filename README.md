@@ -5,10 +5,11 @@ Rozszerzenie do przeglądarek opartych na Chromium (Brave, Edge, Chrome, Chromiu
 | Sposób otwarcia karty | Aktywna / źródłowa karta w grupie | Aktywna / źródłowa karta bez grupy |
 |---|---|---|
 | Ctrl+T, przycisk „+” | ta sama grupa | grupa domyślna |
-| Link w nowej karcie, „Nowa karta po prawej” | ta sama grupa | grupa domyślna |
+| Link w nowej karcie, „Nowa karta po prawej” | ta sama grupa | bez grupy |
 | Nowe okno | – | grupa domyślna |
 | Link z innego programu | grupa domyślna | grupa domyślna |
 | Przywrócona karta lub sesja | bez zmian | bez zmian |
+| Pusta karta po zwinięciu wszystkich grup | – | bez grupy |
 
 Grupa domyślna jest rozpoznawana po nazwie i kolorze. Jeśli nie ma jej w oknie, zostanie tam utworzona. Zwinięta grupa jest rozwijana po dodaniu karty. Karty przypięte i tryb incognito są pomijane.
 

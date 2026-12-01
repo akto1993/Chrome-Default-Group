@@ -127,35 +127,60 @@ test('link otwarty środkowym przyciskiem w grupie zostaje w tej grupie', async 
   assert.equal((await defaultGroupsIn(windowId)).length, 0);
 });
 
-test('link otwarty środkowym przyciskiem poza grupą trafia do grupy domyślnej', async () => {
+test('link otwarty środkowym przyciskiem poza grupą zostaje bez grupy', async () => {
   const { windowId, tabId } = await freshWindow('/plain-link');
   const page = await pageFor('/plain-link');
   await page.click('#link', { button: 'middle' });
   const opened = await waitFor(async () => (await sw((w) => chrome.tabs.query({ windowId: w }), windowId)).find((t) => t.openerTabId === tabId));
-  const grouped = await waitGrouped(opened.id);
-  assert.ok(grouped);
-  assert.equal((await getGroup(grouped.groupId)).title, DEFAULT.title);
-  assert.equal((await getTab(tabId)).groupId, NONE, 'karta źródłowa zostaje bez grupy');
+  assert.ok(opened);
+  await sleep(900);
+  assert.equal((await getTab(opened.id)).groupId, NONE);
+  assert.equal((await defaultGroupsIn(windowId)).length, 0);
 });
 
-test('link target=_blank poza grupą trafia do grupy domyślnej', async () => {
+test('link target=_blank poza grupą zostaje bez grupy', async () => {
   const { windowId, tabId } = await freshWindow('/blank-link');
   const page = await pageFor('/blank-link');
   await page.click('#blank');
   const opened = await waitFor(async () => (await sw((w) => chrome.tabs.query({ windowId: w }), windowId)).find((t) => t.id !== tabId));
-  const grouped = await waitGrouped(opened.id);
+  assert.ok(opened);
+  await sleep(900);
+  assert.equal((await getTab(opened.id)).groupId, NONE);
+  assert.equal((await defaultGroupsIn(windowId)).length, 0);
+});
+
+test('„Nowa karta po prawej” karty bez grupy zostaje bez grupy', async () => {
+  const { windowId, tabId } = await freshWindow('/left');
+  await quietTab({ windowId, url: srv.base + '/right', active: false });
+  const tab = await sw((w, o) => chrome.tabs.create({ windowId: w, index: 1, url: 'chrome://newtab/', openerTabId: o }), windowId, tabId);
+  await sleep(600);
+  assert.equal((await getTab(tab.id)).groupId, NONE);
+  assert.equal((await defaultGroupsIn(windowId)).length, 0);
+});
+
+test('Ctrl+T w karcie bez grupy trafia do grupy domyślnej także, gdy przeglądarka poda kartę otwierającą', async () => {
+  const { windowId, tabId } = await freshWindow();
+  const tab = await sw((w, o) => chrome.tabs.create({ windowId: w, url: 'chrome://newtab/', openerTabId: o }), windowId, tabId);
+  const grouped = await waitGrouped(tab.id);
   assert.ok(grouped);
   assert.equal((await getGroup(grouped.groupId)).title, DEFAULT.title);
 });
 
-test('„Nowa karta po prawej” karty bez grupy trafia do grupy domyślnej', async () => {
-  const { windowId, tabId } = await freshWindow('/left');
-  await quietTab({ windowId, url: srv.base + '/right', active: false });
-  const tab = await sw((w) => chrome.tabs.create({ windowId: w, index: 1, url: 'chrome://newtab/' }), windowId);
-  const grouped = await waitGrouped(tab.id);
-  assert.ok(grouped);
-  assert.equal((await getGroup(grouped.groupId)).title, DEFAULT.title);
-  assert.equal((await getTab(tabId)).groupId, NONE);
+test('pusta karta utworzona po zwinięciu wszystkich grup zostaje bez grupy', async () => {
+  const { windowId, tabId } = await freshWindow();
+  const other = await quietTab({ windowId, url: srv.base + '/other', active: false });
+  await makeGroup([tabId], { title: 'Work', color: 'red' });
+  await makeGroup([other.id], { ...DEFAULT });
+  // Stan po zwinięciu grup w interfejsie: wszystkie karty są w zwiniętych grupach,
+  // a przeglądarka dodaje na końcu nową kartę.
+  await sw(async (w) => {
+    for (const g of await chrome.tabGroups.query({ windowId: w })) await chrome.tabGroups.update(g.id, { collapsed: true });
+  }, windowId);
+  const tab = await ctrlT(windowId);
+  await sleep(600);
+  assert.equal((await getTab(tab.id)).groupId, NONE);
+  const groups = await groupsIn(windowId);
+  assert.ok(groups.every((g) => g.collapsed), 'grupy zostają zwinięte');
 });
 
 test('„Nowa karta po prawej” karty z grupy trafia do tej grupy', async () => {

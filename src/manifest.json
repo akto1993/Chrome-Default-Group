@@ -7,7 +7,7 @@
   "default_locale": "en",
   "minimum_chrome_version": "120",
   "incognito": "not_allowed",
-  "permissions": ["tabs", "tabGroups", "storage", "sessions", "contextMenus"],
+  "permissions": ["tabs", "tabGroups", "storage", "sessions", "contextMenus", "webNavigation"],
   "background": {
     "service_worker": "background.js",
     "type": "module"

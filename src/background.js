@@ -102,6 +102,18 @@ chrome.windows.onRemoved.addListener(async (windowId) => {
 });
 
 // ---------------------------------------------------------------------------
+// Karty otwarte linkiem ze strony (link w nowej karcie, target=_blank,
+// window.open). Przeglądarka ustawia openerTabId także dla linków z innych
+// programów, więc tylko to zdarzenie pozwala je odróżnić.
+
+const linkSources = new Map(); // tabId -> sourceTabId
+
+chrome.webNavigation.onCreatedNavigationTarget.addListener(({ tabId, sourceTabId }) => {
+  linkSources.set(tabId, sourceTabId);
+  setTimeout(() => linkSources.delete(tabId), 10000);
+});
+
+// ---------------------------------------------------------------------------
 // Główna logika
 
 chrome.tabs.onCreated.addListener((tab) => {
@@ -123,8 +135,9 @@ async function handleCreatedTab(tab) {
   const win = await chrome.windows.get(tab.windowId).catch(() => null);
   if (!win || win.type !== 'normal') return;
 
-  const initialUrl = tab.pendingUrl || tab.url || '';
-  const isNewTabPage = initialUrl === '' || NEW_TAB_URL.test(initialUrl);
+  // Karta otwarta linkiem nie ma jeszcze adresu, więc pusty adres nie oznacza
+  // strony nowej karty.
+  const isNewTabPage = NEW_TAB_URL.test(tab.pendingUrl || tab.url || '');
   await sleep(isNewTabPage ? NEW_TAB_DELAY_MS : OTHER_TAB_DELAY_MS);
 
   const current = await chrome.tabs.get(tab.id).catch(() => null);
@@ -136,38 +149,55 @@ async function handleCreatedTab(tab) {
   if (!isNewTabPage) {
     if (Math.abs(lastRestoreAt - createdAt) < RESTORE_WINDOW_MS) return;
     const startedAt = await startedAtPromise;
-    if (!tab.openerTabId && createdAt - startedAt < STARTUP_GRACE_MS) return;
+    if (!linkSources.has(tab.id) && createdAt - startedAt < STARTUP_GRACE_MS) return;
   }
 
-  const sourceGroupId = await findSourceGroup(current, tab.openerTabId, previousActiveId, isNewTabPage);
-  if (sourceGroupId !== NO_GROUP) {
-    await addToGroup(current.id, sourceGroupId);
-  } else if (settings.defaultGroup) {
-    await addToDefaultGroup(current, settings.defaultGroup);
+  const target = await chooseTarget(current, linkSources.get(tab.id), previousActiveId, isNewTabPage);
+  if (target === DEFAULT_GROUP) {
+    if (settings.defaultGroup) await addToDefaultGroup(current, settings.defaultGroup);
+  } else if (target !== NO_GROUP) {
+    await addToGroup(current.id, target);
   }
 }
 
-// Zwraca grupę, w której użytkownik wykonał akcję otwierającą kartę,
-// albo NO_GROUP, jeśli karta ma trafić do grupy domyślnej.
-async function findSourceGroup(tab, openerTabId, previousActiveId, isNewTabPage) {
-  if (openerTabId) {
-    const opener = await chrome.tabs.get(openerTabId).catch(() => null);
-    return opener && opener.windowId === tab.windowId ? opener.groupId : NO_GROUP;
-  }
-  // Karta z innego programu, zakładki itp. – do grupy domyślnej.
-  if (!isNewTabPage) return NO_GROUP;
+const DEFAULT_GROUP = Symbol('default-group');
 
+// Decyduje, dokąd trafia nowa karta: identyfikator istniejącej grupy,
+// DEFAULT_GROUP albo NO_GROUP (karta zostaje bez grupy).
+async function chooseTarget(tab, linkSourceId, previousActiveId, isNewTabPage) {
   const windowTabs = await chrome.tabs.query({ windowId: tab.windowId });
-  const isLast = tab.index === windowTabs.length - 1;
-  if (!isLast) {
-    // „Nowa karta po prawej” – grupa karty po lewej stronie nowej.
-    const left = windowTabs.find((t) => t.index === tab.index - 1);
-    return left?.groupId ?? NO_GROUP;
+
+  if (isNewTabPage) {
+    // Po zwinięciu wszystkich grup przeglądarka sama tworzy pustą kartę, bo
+    // nie ma żadnej widocznej. Przy zwykłym Ctrl+T to niemożliwe, bo aktywna
+    // karta zawsze jest widoczna.
+    const collapsed = new Set((await chrome.tabGroups.query({ windowId: tab.windowId, collapsed: true })).map((g) => g.id));
+    const others = windowTabs.filter((t) => t.id !== tab.id);
+    if (others.length > 0 && others.every((t) => collapsed.has(t.groupId))) return NO_GROUP;
+
+    // Karta otwierająca jest ignorowana, bo przeglądarka może ją ustawiać
+    // także przy Ctrl+T. Rozstrzyga pozycja nowej karty.
+    const isLast = tab.index === windowTabs.length - 1;
+    if (!isLast) {
+      // „Nowa karta po prawej” – zostaje tam, gdzie karta po lewej (także bez grupy).
+      const left = windowTabs.find((t) => t.index === tab.index - 1);
+      return left?.groupId ?? NO_GROUP;
+    }
+    // Ctrl+T / „+” – grupa karty aktywnej przed otwarciem nowej, inaczej domyślna.
+    const previous = windowTabs.find((t) => t.id === previousActiveId && t.id !== tab.id);
+    return previous && previous.groupId !== NO_GROUP ? previous.groupId : DEFAULT_GROUP;
   }
-  // Ctrl+T / „+” – grupa karty, która była aktywna przed otwarciem nowej.
-  if (previousActiveId == null || previousActiveId === tab.id) return NO_GROUP;
-  const previous = windowTabs.find((t) => t.id === previousActiveId);
-  return previous?.groupId ?? NO_GROUP;
+
+  if (linkSourceId != null) {
+    // Link otwarty w nowej karcie – zostaje tam, gdzie karta-matka.
+    const opener = await chrome.tabs.get(linkSourceId).catch(() => null);
+    if (!opener || opener.groupId === NO_GROUP) return NO_GROUP;
+    // Grupa matki jest w innym oknie (link otwarty w nowym oknie).
+    return opener.windowId === tab.windowId ? opener.groupId : DEFAULT_GROUP;
+  }
+
+  // Link z innego programu, zakładka otwarta w nowej karcie itp.
+  return DEFAULT_GROUP;
 }
 
 async function addToGroup(tabId, groupId) {
