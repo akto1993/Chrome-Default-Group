@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "ja"
+  },
+  "extName": {
+    "message": "デフォルトのタブグループ"
+  },
+  "extShortName": {
+    "message": "デフォルトのタブグループ"
+  },
+  "extDescription": {
+    "message": "新しいタブをデフォルトのグループ、または作業中のグループに追加します。"
+  },
+  "enabledLabel": {
+    "message": "有効"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "デフォルトのグループ"
+  },
+  "noGroup": {
+    "message": "グループなし"
+  },
+  "groupsInWindowHeading": {
+    "message": "このウィンドウのグループ"
+  },
+  "noGroupsInWindow": {
+    "message": "このウィンドウにはタブグループがありません。"
+  },
+  "setAsDefault": {
+    "message": "デフォルトに設定"
+  },
+  "isDefault": {
+    "message": "デフォルト"
+  },
+  "untitledGroup": {
+    "message": "（名前なし）"
+  },
+  "openOptions": {
+    "message": "設定"
+  },
+  "optionsTitle": {
+    "message": "デフォルトのタブグループ – 設定"
+  },
+  "openGroupsHeading": {
+    "message": "開いているグループ"
+  },
+  "noOpenGroups": {
+    "message": "開いているタブグループはありません。"
+  },
+  "manualHeading": {
+    "message": "手動で設定"
+  },
+  "groupNameLabel": {
+    "message": "グループ名"
+  },
+  "groupNamePlaceholder": {
+    "message": "例: 仕事"
+  },
+  "groupColorLabel": {
+    "message": "グループの色"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "howItWorksHeading": {
+    "message": "仕組み"
+  },
+  "help1": {
+    "message": "新しいタブ（Ctrl+T、＋ボタン）はアクティブなタブのグループに追加されます。アクティブなタブがグループに属していない場合は、デフォルトのグループに追加されます。"
+  },
+  "help2": {
+    "message": "新しいタブで開いたリンクと「右側に新しいタブを開く」は、開いた元のタブと同じグループに入ります。"
+  },
+  "help3": {
+    "message": "他のアプリから開いたリンクはデフォルトのグループに追加されます。"
+  },
+  "help4": {
+    "message": "ページまたは拡張機能アイコンを右クリックして、デフォルトのグループを設定することもできます。"
+  },
+  "help5": {
+    "message": "デフォルトのグループは名前と色で識別されます。ウィンドウに存在しない場合は、そこに作成されます。"
+  },
+  "menuSetDefault": {
+    "message": "このタブのグループをデフォルトに設定"
+  },
+  "noGroupSet": {
+    "message": "デフォルト: グループなし"
+  },
+  "defaultGroupSet": {
+    "message": "デフォルトのグループを設定しました"
+  },
+  "color_grey": {
+    "message": "グレー"
+  },
+  "color_blue": {
+    "message": "青"
+  },
+  "color_red": {
+    "message": "赤"
+  },
+  "color_yellow": {
+    "message": "黄"
+  },
+  "color_green": {
+    "message": "緑"
+  },
+  "color_pink": {
+    "message": "ピンク"
+  },
+  "color_purple": {
+    "message": "紫"
+  },
+  "color_cyan": {
+    "message": "シアン"
+  },
+  "color_orange": {
+    "message": "オレンジ"
+  }
+}

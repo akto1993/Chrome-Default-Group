@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "uk"
+  },
+  "extName": {
+    "message": "Група вкладок за замовчуванням"
+  },
+  "extShortName": {
+    "message": "Група вкладок за замовчуванням"
+  },
+  "extDescription": {
+    "message": "Додає нові вкладки до групи за замовчуванням або до групи, у якій ви зараз працюєте."
+  },
+  "enabledLabel": {
+    "message": "Увімкнено"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "Група за замовчуванням"
+  },
+  "noGroup": {
+    "message": "Без групи"
+  },
+  "groupsInWindowHeading": {
+    "message": "Групи в цьому вікні"
+  },
+  "noGroupsInWindow": {
+    "message": "У цьому вікні немає груп вкладок."
+  },
+  "setAsDefault": {
+    "message": "Зробити групою за замовчуванням"
+  },
+  "isDefault": {
+    "message": "За замовчуванням"
+  },
+  "untitledGroup": {
+    "message": "(без назви)"
+  },
+  "openOptions": {
+    "message": "Налаштування"
+  },
+  "optionsTitle": {
+    "message": "Група вкладок за замовчуванням – налаштування"
+  },
+  "openGroupsHeading": {
+    "message": "Відкриті групи"
+  },
+  "noOpenGroups": {
+    "message": "Немає відкритих груп вкладок."
+  },
+  "manualHeading": {
+    "message": "Задати вручну"
+  },
+  "groupNameLabel": {
+    "message": "Назва групи"
+  },
+  "groupNamePlaceholder": {
+    "message": "напр. Робота"
+  },
+  "groupColorLabel": {
+    "message": "Колір групи"
+  },
+  "save": {
+    "message": "Зберегти"
+  },
+  "howItWorksHeading": {
+    "message": "Як це працює"
+  },
+  "help1": {
+    "message": "Нова вкладка (Ctrl+T, кнопка +) потрапляє до групи активної вкладки; якщо активна вкладка не в групі — до групи за замовчуванням."
+  },
+  "help2": {
+    "message": "Посилання, відкриті в новій вкладці, і «Нова вкладка праворуч» залишаються в тій самій групі, що й вкладка, з якої їх відкрили."
+  },
+  "help3": {
+    "message": "Посилання, відкриті з інших програм, потрапляють до групи за замовчуванням."
+  },
+  "help4": {
+    "message": "Групу за замовчуванням також можна задати правою кнопкою миші на сторінці або на значку розширення."
+  },
+  "help5": {
+    "message": "Група за замовчуванням розпізнається за назвою та кольором. Якщо її немає у вікні, її буде там створено."
+  },
+  "menuSetDefault": {
+    "message": "Зробити групу цієї вкладки групою за замовчуванням"
+  },
+  "noGroupSet": {
+    "message": "За замовчуванням: без групи"
+  },
+  "defaultGroupSet": {
+    "message": "Групу за замовчуванням задано"
+  },
+  "color_grey": {
+    "message": "Сірий"
+  },
+  "color_blue": {
+    "message": "Синій"
+  },
+  "color_red": {
+    "message": "Червоний"
+  },
+  "color_yellow": {
+    "message": "Жовтий"
+  },
+  "color_green": {
+    "message": "Зелений"
+  },
+  "color_pink": {
+    "message": "Рожевий"
+  },
+  "color_purple": {
+    "message": "Фіолетовий"
+  },
+  "color_cyan": {
+    "message": "Бірюзовий"
+  },
+  "color_orange": {
+    "message": "Помаранчевий"
+  }
+}

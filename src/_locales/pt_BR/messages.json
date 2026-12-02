@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "pt-BR"
+  },
+  "extName": {
+    "message": "Grupo de guias padrão"
+  },
+  "extShortName": {
+    "message": "Grupo de guias padrão"
+  },
+  "extDescription": {
+    "message": "Adiciona novas guias a um grupo padrão ou ao grupo em que você está trabalhando."
+  },
+  "enabledLabel": {
+    "message": "Ativado"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "Grupo padrão"
+  },
+  "noGroup": {
+    "message": "Sem grupo"
+  },
+  "groupsInWindowHeading": {
+    "message": "Grupos nesta janela"
+  },
+  "noGroupsInWindow": {
+    "message": "Não há grupos de guias nesta janela."
+  },
+  "setAsDefault": {
+    "message": "Definir como padrão"
+  },
+  "isDefault": {
+    "message": "Padrão"
+  },
+  "untitledGroup": {
+    "message": "(sem nome)"
+  },
+  "openOptions": {
+    "message": "Configurações"
+  },
+  "optionsTitle": {
+    "message": "Grupo de guias padrão – configurações"
+  },
+  "openGroupsHeading": {
+    "message": "Grupos abertos"
+  },
+  "noOpenGroups": {
+    "message": "Não há grupos de guias abertos."
+  },
+  "manualHeading": {
+    "message": "Definir manualmente"
+  },
+  "groupNameLabel": {
+    "message": "Nome do grupo"
+  },
+  "groupNamePlaceholder": {
+    "message": "ex.: Trabalho"
+  },
+  "groupColorLabel": {
+    "message": "Cor do grupo"
+  },
+  "save": {
+    "message": "Salvar"
+  },
+  "howItWorksHeading": {
+    "message": "Como funciona"
+  },
+  "help1": {
+    "message": "Uma nova guia (Ctrl+T, botão +) entra no grupo da guia ativa; se a guia ativa não estiver em um grupo, vai para o grupo padrão."
+  },
+  "help2": {
+    "message": "Links abertos em uma nova guia e “Nova guia à direita” ficam no mesmo grupo da guia de onde foram abertos."
+  },
+  "help3": {
+    "message": "Links abertos a partir de outros programas vão para o grupo padrão."
+  },
+  "help4": {
+    "message": "Você também pode definir o grupo padrão clicando com o botão direito na página ou no ícone da extensão."
+  },
+  "help5": {
+    "message": "O grupo padrão é reconhecido pelo nome e pela cor. Se ele não existir em uma janela, será criado nela."
+  },
+  "menuSetDefault": {
+    "message": "Definir o grupo desta guia como padrão"
+  },
+  "noGroupSet": {
+    "message": "Padrão: sem grupo"
+  },
+  "defaultGroupSet": {
+    "message": "Grupo padrão definido"
+  },
+  "color_grey": {
+    "message": "Cinza"
+  },
+  "color_blue": {
+    "message": "Azul"
+  },
+  "color_red": {
+    "message": "Vermelho"
+  },
+  "color_yellow": {
+    "message": "Amarelo"
+  },
+  "color_green": {
+    "message": "Verde"
+  },
+  "color_pink": {
+    "message": "Rosa"
+  },
+  "color_purple": {
+    "message": "Roxo"
+  },
+  "color_cyan": {
+    "message": "Ciano"
+  },
+  "color_orange": {
+    "message": "Laranja"
+  }
+}

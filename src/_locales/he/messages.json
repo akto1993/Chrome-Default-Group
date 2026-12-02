@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "he"
+  },
+  "extName": {
+    "message": "קבוצת כרטיסיות ברירת מחדל"
+  },
+  "extShortName": {
+    "message": "קבוצת כרטיסיות ברירת מחדל"
+  },
+  "extDescription": {
+    "message": "מוסיף כרטיסיות חדשות לקבוצת ברירת מחדל או לקבוצה שבה אתם עובדים כעת."
+  },
+  "enabledLabel": {
+    "message": "מופעל"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "קבוצת ברירת מחדל"
+  },
+  "noGroup": {
+    "message": "ללא קבוצה"
+  },
+  "groupsInWindowHeading": {
+    "message": "קבוצות בחלון זה"
+  },
+  "noGroupsInWindow": {
+    "message": "אין קבוצות כרטיסיות בחלון זה."
+  },
+  "setAsDefault": {
+    "message": "הגדרה כברירת מחדל"
+  },
+  "isDefault": {
+    "message": "ברירת מחדל"
+  },
+  "untitledGroup": {
+    "message": "(ללא שם)"
+  },
+  "openOptions": {
+    "message": "הגדרות"
+  },
+  "optionsTitle": {
+    "message": "קבוצת כרטיסיות ברירת מחדל – הגדרות"
+  },
+  "openGroupsHeading": {
+    "message": "קבוצות פתוחות"
+  },
+  "noOpenGroups": {
+    "message": "אין קבוצות כרטיסיות פתוחות."
+  },
+  "manualHeading": {
+    "message": "הגדרה ידנית"
+  },
+  "groupNameLabel": {
+    "message": "שם הקבוצה"
+  },
+  "groupNamePlaceholder": {
+    "message": "לדוגמה: עבודה"
+  },
+  "groupColorLabel": {
+    "message": "צבע הקבוצה"
+  },
+  "save": {
+    "message": "שמירה"
+  },
+  "howItWorksHeading": {
+    "message": "איך זה עובד"
+  },
+  "help1": {
+    "message": "כרטיסייה חדשה (Ctrl+T, לחצן +) מצטרפת לקבוצה של הכרטיסייה הפעילה; אם הכרטיסייה הפעילה אינה בקבוצה, היא עוברת לקבוצת ברירת המחדל."
+  },
+  "help2": {
+    "message": "קישורים שנפתחים בכרטיסייה חדשה ו״כרטיסייה חדשה מימין״ נשארים באותה קבוצה של הכרטיסייה שממנה נפתחו."
+  },
+  "help3": {
+    "message": "קישורים שנפתחים מתוכנות אחרות עוברים לקבוצת ברירת המחדל."
+  },
+  "help4": {
+    "message": "אפשר גם להגדיר את קבוצת ברירת המחדל בלחיצה ימנית על הדף או על סמל התוסף."
+  },
+  "help5": {
+    "message": "קבוצת ברירת המחדל מזוהה לפי השם והצבע שלה. אם היא לא קיימת בחלון, היא תיווצר בו."
+  },
+  "menuSetDefault": {
+    "message": "הגדרת הקבוצה של כרטיסייה זו כברירת מחדל"
+  },
+  "noGroupSet": {
+    "message": "ברירת מחדל: ללא קבוצה"
+  },
+  "defaultGroupSet": {
+    "message": "קבוצת ברירת המחדל הוגדרה"
+  },
+  "color_grey": {
+    "message": "אפור"
+  },
+  "color_blue": {
+    "message": "כחול"
+  },
+  "color_red": {
+    "message": "אדום"
+  },
+  "color_yellow": {
+    "message": "צהוב"
+  },
+  "color_green": {
+    "message": "ירוק"
+  },
+  "color_pink": {
+    "message": "ורוד"
+  },
+  "color_purple": {
+    "message": "סגול"
+  },
+  "color_cyan": {
+    "message": "טורקיז"
+  },
+  "color_orange": {
+    "message": "כתום"
+  }
+}

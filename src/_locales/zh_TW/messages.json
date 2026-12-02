@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "zh-TW"
+  },
+  "extName": {
+    "message": "預設分頁群組"
+  },
+  "extShortName": {
+    "message": "預設分頁群組"
+  },
+  "extDescription": {
+    "message": "將新分頁加入預設群組，或加入你目前使用中的群組。"
+  },
+  "enabledLabel": {
+    "message": "已啟用"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "預設群組"
+  },
+  "noGroup": {
+    "message": "無群組"
+  },
+  "groupsInWindowHeading": {
+    "message": "這個視窗中的群組"
+  },
+  "noGroupsInWindow": {
+    "message": "這個視窗中沒有分頁群組。"
+  },
+  "setAsDefault": {
+    "message": "設為預設"
+  },
+  "isDefault": {
+    "message": "預設"
+  },
+  "untitledGroup": {
+    "message": "（未命名）"
+  },
+  "openOptions": {
+    "message": "設定"
+  },
+  "optionsTitle": {
+    "message": "預設分頁群組 – 設定"
+  },
+  "openGroupsHeading": {
+    "message": "已開啟的群組"
+  },
+  "noOpenGroups": {
+    "message": "沒有已開啟的分頁群組。"
+  },
+  "manualHeading": {
+    "message": "手動設定"
+  },
+  "groupNameLabel": {
+    "message": "群組名稱"
+  },
+  "groupNamePlaceholder": {
+    "message": "例如：工作"
+  },
+  "groupColorLabel": {
+    "message": "群組顏色"
+  },
+  "save": {
+    "message": "儲存"
+  },
+  "howItWorksHeading": {
+    "message": "運作方式"
+  },
+  "help1": {
+    "message": "新分頁（Ctrl+T、+ 按鈕）會加入目前分頁所在的群組；如果目前分頁不在任何群組中，則加入預設群組。"
+  },
+  "help2": {
+    "message": "在新分頁中開啟的連結和「在右側開啟新分頁」會留在開啟它們的分頁所在的群組中。"
+  },
+  "help3": {
+    "message": "從其他程式開啟的連結會加入預設群組。"
+  },
+  "help4": {
+    "message": "你也可以在網頁或擴充功能圖示上按一下滑鼠右鍵來設定預設群組。"
+  },
+  "help5": {
+    "message": "預設群組是依名稱和顏色辨識。如果視窗中沒有這個群組，就會在該視窗中建立。"
+  },
+  "menuSetDefault": {
+    "message": "將這個分頁的群組設為預設"
+  },
+  "noGroupSet": {
+    "message": "預設：無群組"
+  },
+  "defaultGroupSet": {
+    "message": "已設定預設群組"
+  },
+  "color_grey": {
+    "message": "灰色"
+  },
+  "color_blue": {
+    "message": "藍色"
+  },
+  "color_red": {
+    "message": "紅色"
+  },
+  "color_yellow": {
+    "message": "黃色"
+  },
+  "color_green": {
+    "message": "綠色"
+  },
+  "color_pink": {
+    "message": "粉紅色"
+  },
+  "color_purple": {
+    "message": "紫色"
+  },
+  "color_cyan": {
+    "message": "青色"
+  },
+  "color_orange": {
+    "message": "橘色"
+  }
+}

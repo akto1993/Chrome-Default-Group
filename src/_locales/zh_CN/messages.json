@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "zh-CN"
+  },
+  "extName": {
+    "message": "默认标签页分组"
+  },
+  "extShortName": {
+    "message": "默认标签页分组"
+  },
+  "extDescription": {
+    "message": "将新标签页添加到默认分组，或添加到您当前正在使用的分组。"
+  },
+  "enabledLabel": {
+    "message": "已启用"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "默认分组"
+  },
+  "noGroup": {
+    "message": "无分组"
+  },
+  "groupsInWindowHeading": {
+    "message": "此窗口中的分组"
+  },
+  "noGroupsInWindow": {
+    "message": "此窗口中没有标签页分组。"
+  },
+  "setAsDefault": {
+    "message": "设为默认"
+  },
+  "isDefault": {
+    "message": "默认"
+  },
+  "untitledGroup": {
+    "message": "（未命名）"
+  },
+  "openOptions": {
+    "message": "设置"
+  },
+  "optionsTitle": {
+    "message": "默认标签页分组 – 设置"
+  },
+  "openGroupsHeading": {
+    "message": "已打开的分组"
+  },
+  "noOpenGroups": {
+    "message": "没有已打开的标签页分组。"
+  },
+  "manualHeading": {
+    "message": "手动设置"
+  },
+  "groupNameLabel": {
+    "message": "分组名称"
+  },
+  "groupNamePlaceholder": {
+    "message": "例如：工作"
+  },
+  "groupColorLabel": {
+    "message": "分组颜色"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "howItWorksHeading": {
+    "message": "工作原理"
+  },
+  "help1": {
+    "message": "新标签页（Ctrl+T、+ 按钮）会加入当前标签页所在的分组；如果当前标签页不在任何分组中，则加入默认分组。"
+  },
+  "help2": {
+    "message": "在新标签页中打开的链接和“在右侧新建标签页”会留在打开它们的标签页所在的分组中。"
+  },
+  "help3": {
+    "message": "从其他程序打开的链接会加入默认分组。"
+  },
+  "help4": {
+    "message": "您也可以右键点击页面或扩展程序图标来设置默认分组。"
+  },
+  "help5": {
+    "message": "默认分组按名称和颜色识别。如果窗口中没有该分组，则会在该窗口中创建。"
+  },
+  "menuSetDefault": {
+    "message": "将此标签页的分组设为默认"
+  },
+  "noGroupSet": {
+    "message": "默认：无分组"
+  },
+  "defaultGroupSet": {
+    "message": "已设置默认分组"
+  },
+  "color_grey": {
+    "message": "灰色"
+  },
+  "color_blue": {
+    "message": "蓝色"
+  },
+  "color_red": {
+    "message": "红色"
+  },
+  "color_yellow": {
+    "message": "黄色"
+  },
+  "color_green": {
+    "message": "绿色"
+  },
+  "color_pink": {
+    "message": "粉色"
+  },
+  "color_purple": {
+    "message": "紫色"
+  },
+  "color_cyan": {
+    "message": "青色"
+  },
+  "color_orange": {
+    "message": "橙色"
+  }
+}

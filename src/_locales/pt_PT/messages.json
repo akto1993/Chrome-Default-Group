@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "pt-PT"
+  },
+  "extName": {
+    "message": "Grupo de separadores predefinido"
+  },
+  "extShortName": {
+    "message": "Grupo de separadores predefinido"
+  },
+  "extDescription": {
+    "message": "Adiciona os novos separadores a um grupo predefinido ou ao grupo em que está a trabalhar."
+  },
+  "enabledLabel": {
+    "message": "Ativado"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "Grupo predefinido"
+  },
+  "noGroup": {
+    "message": "Sem grupo"
+  },
+  "groupsInWindowHeading": {
+    "message": "Grupos nesta janela"
+  },
+  "noGroupsInWindow": {
+    "message": "Não existem grupos de separadores nesta janela."
+  },
+  "setAsDefault": {
+    "message": "Definir como predefinido"
+  },
+  "isDefault": {
+    "message": "Predefinido"
+  },
+  "untitledGroup": {
+    "message": "(sem nome)"
+  },
+  "openOptions": {
+    "message": "Definições"
+  },
+  "optionsTitle": {
+    "message": "Grupo de separadores predefinido – definições"
+  },
+  "openGroupsHeading": {
+    "message": "Grupos abertos"
+  },
+  "noOpenGroups": {
+    "message": "Não existem grupos de separadores abertos."
+  },
+  "manualHeading": {
+    "message": "Definir manualmente"
+  },
+  "groupNameLabel": {
+    "message": "Nome do grupo"
+  },
+  "groupNamePlaceholder": {
+    "message": "p. ex. Trabalho"
+  },
+  "groupColorLabel": {
+    "message": "Cor do grupo"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "howItWorksHeading": {
+    "message": "Como funciona"
+  },
+  "help1": {
+    "message": "Um novo separador (Ctrl+T, botão +) junta-se ao grupo do separador ativo; se o separador ativo não estiver num grupo, vai para o grupo predefinido."
+  },
+  "help2": {
+    "message": "As ligações abertas num novo separador e “Novo separador à direita” ficam no mesmo grupo do separador a partir do qual foram abertas."
+  },
+  "help3": {
+    "message": "As ligações abertas a partir de outros programas vão para o grupo predefinido."
+  },
+  "help4": {
+    "message": "Também pode definir o grupo predefinido com o botão direito do rato na página ou no ícone da extensão."
+  },
+  "help5": {
+    "message": "O grupo predefinido é reconhecido pelo nome e pela cor. Se não existir numa janela, é criado nela."
+  },
+  "menuSetDefault": {
+    "message": "Definir o grupo deste separador como predefinido"
+  },
+  "noGroupSet": {
+    "message": "Predefinição: sem grupo"
+  },
+  "defaultGroupSet": {
+    "message": "Grupo predefinido definido"
+  },
+  "color_grey": {
+    "message": "Cinzento"
+  },
+  "color_blue": {
+    "message": "Azul"
+  },
+  "color_red": {
+    "message": "Vermelho"
+  },
+  "color_yellow": {
+    "message": "Amarelo"
+  },
+  "color_green": {
+    "message": "Verde"
+  },
+  "color_pink": {
+    "message": "Rosa"
+  },
+  "color_purple": {
+    "message": "Roxo"
+  },
+  "color_cyan": {
+    "message": "Ciano"
+  },
+  "color_orange": {
+    "message": "Laranja"
+  }
+}

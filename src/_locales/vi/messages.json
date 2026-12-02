@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "vi"
+  },
+  "extName": {
+    "message": "Nhóm thẻ mặc định"
+  },
+  "extShortName": {
+    "message": "Nhóm thẻ mặc định"
+  },
+  "extDescription": {
+    "message": "Thêm thẻ mới vào nhóm mặc định hoặc vào nhóm bạn đang làm việc."
+  },
+  "enabledLabel": {
+    "message": "Bật"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "Nhóm mặc định"
+  },
+  "noGroup": {
+    "message": "Không có nhóm"
+  },
+  "groupsInWindowHeading": {
+    "message": "Các nhóm trong cửa sổ này"
+  },
+  "noGroupsInWindow": {
+    "message": "Cửa sổ này không có nhóm thẻ nào."
+  },
+  "setAsDefault": {
+    "message": "Đặt làm mặc định"
+  },
+  "isDefault": {
+    "message": "Mặc định"
+  },
+  "untitledGroup": {
+    "message": "(chưa đặt tên)"
+  },
+  "openOptions": {
+    "message": "Cài đặt"
+  },
+  "optionsTitle": {
+    "message": "Nhóm thẻ mặc định – cài đặt"
+  },
+  "openGroupsHeading": {
+    "message": "Nhóm đang mở"
+  },
+  "noOpenGroups": {
+    "message": "Không có nhóm thẻ nào đang mở."
+  },
+  "manualHeading": {
+    "message": "Đặt thủ công"
+  },
+  "groupNameLabel": {
+    "message": "Tên nhóm"
+  },
+  "groupNamePlaceholder": {
+    "message": "vd: Công việc"
+  },
+  "groupColorLabel": {
+    "message": "Màu nhóm"
+  },
+  "save": {
+    "message": "Lưu"
+  },
+  "howItWorksHeading": {
+    "message": "Cách hoạt động"
+  },
+  "help1": {
+    "message": "Thẻ mới (Ctrl+T, nút +) được thêm vào nhóm của thẻ đang hoạt động; nếu thẻ đang hoạt động không thuộc nhóm nào, thẻ mới vào nhóm mặc định."
+  },
+  "help2": {
+    "message": "Liên kết mở trong thẻ mới và “Thẻ mới bên phải” ở lại cùng nhóm với thẻ đã mở chúng."
+  },
+  "help3": {
+    "message": "Liên kết mở từ các chương trình khác được thêm vào nhóm mặc định."
+  },
+  "help4": {
+    "message": "Bạn cũng có thể đặt nhóm mặc định bằng cách nhấp chuột phải vào trang hoặc biểu tượng tiện ích."
+  },
+  "help5": {
+    "message": "Nhóm mặc định được nhận diện theo tên và màu. Nếu cửa sổ chưa có nhóm này, nhóm sẽ được tạo ở đó."
+  },
+  "menuSetDefault": {
+    "message": "Đặt nhóm của thẻ này làm mặc định"
+  },
+  "noGroupSet": {
+    "message": "Mặc định: không có nhóm"
+  },
+  "defaultGroupSet": {
+    "message": "Đã đặt nhóm mặc định"
+  },
+  "color_grey": {
+    "message": "Xám"
+  },
+  "color_blue": {
+    "message": "Xanh dương"
+  },
+  "color_red": {
+    "message": "Đỏ"
+  },
+  "color_yellow": {
+    "message": "Vàng"
+  },
+  "color_green": {
+    "message": "Xanh lá"
+  },
+  "color_pink": {
+    "message": "Hồng"
+  },
+  "color_purple": {
+    "message": "Tím"
+  },
+  "color_cyan": {
+    "message": "Lam"
+  },
+  "color_orange": {
+    "message": "Cam"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "ru"
+  },
+  "extName": {
+    "message": "Группа вкладок по умолчанию"
+  },
+  "extShortName": {
+    "message": "Группа вкладок по умолчанию"
+  },
+  "extDescription": {
+    "message": "Добавляет новые вкладки в группу по умолчанию или в группу, в которой вы сейчас работаете."
+  },
+  "enabledLabel": {
+    "message": "Включено"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "Группа по умолчанию"
+  },
+  "noGroup": {
+    "message": "Без группы"
+  },
+  "groupsInWindowHeading": {
+    "message": "Группы в этом окне"
+  },
+  "noGroupsInWindow": {
+    "message": "В этом окне нет групп вкладок."
+  },
+  "setAsDefault": {
+    "message": "Сделать группой по умолчанию"
+  },
+  "isDefault": {
+    "message": "По умолчанию"
+  },
+  "untitledGroup": {
+    "message": "(без названия)"
+  },
+  "openOptions": {
+    "message": "Настройки"
+  },
+  "optionsTitle": {
+    "message": "Группа вкладок по умолчанию – настройки"
+  },
+  "openGroupsHeading": {
+    "message": "Открытые группы"
+  },
+  "noOpenGroups": {
+    "message": "Нет открытых групп вкладок."
+  },
+  "manualHeading": {
+    "message": "Задать вручную"
+  },
+  "groupNameLabel": {
+    "message": "Название группы"
+  },
+  "groupNamePlaceholder": {
+    "message": "например, Работа"
+  },
+  "groupColorLabel": {
+    "message": "Цвет группы"
+  },
+  "save": {
+    "message": "Сохранить"
+  },
+  "howItWorksHeading": {
+    "message": "Как это работает"
+  },
+  "help1": {
+    "message": "Новая вкладка (Ctrl+T, кнопка +) попадает в группу активной вкладки; если активная вкладка не в группе — в группу по умолчанию."
+  },
+  "help2": {
+    "message": "Ссылки, открытые в новой вкладке, и «Новая вкладка справа» остаются в той же группе, что и вкладка, из которой их открыли."
+  },
+  "help3": {
+    "message": "Ссылки, открытые из других программ, попадают в группу по умолчанию."
+  },
+  "help4": {
+    "message": "Группу по умолчанию также можно задать правой кнопкой мыши на странице или на значке расширения."
+  },
+  "help5": {
+    "message": "Группа по умолчанию распознаётся по названию и цвету. Если в окне её нет, она будет там создана."
+  },
+  "menuSetDefault": {
+    "message": "Сделать группу этой вкладки группой по умолчанию"
+  },
+  "noGroupSet": {
+    "message": "По умолчанию: без группы"
+  },
+  "defaultGroupSet": {
+    "message": "Группа по умолчанию задана"
+  },
+  "color_grey": {
+    "message": "Серый"
+  },
+  "color_blue": {
+    "message": "Синий"
+  },
+  "color_red": {
+    "message": "Красный"
+  },
+  "color_yellow": {
+    "message": "Жёлтый"
+  },
+  "color_green": {
+    "message": "Зелёный"
+  },
+  "color_pink": {
+    "message": "Розовый"
+  },
+  "color_purple": {
+    "message": "Фиолетовый"
+  },
+  "color_cyan": {
+    "message": "Бирюзовый"
+  },
+  "color_orange": {
+    "message": "Оранжевый"
+  }
+}

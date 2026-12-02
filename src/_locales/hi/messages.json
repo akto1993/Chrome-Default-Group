@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "hi"
+  },
+  "extName": {
+    "message": "डिफ़ॉल्ट टैब समूह"
+  },
+  "extShortName": {
+    "message": "डिफ़ॉल्ट टैब समूह"
+  },
+  "extDescription": {
+    "message": "नए टैब को डिफ़ॉल्ट समूह में या उस समूह में जोड़ता है जिसमें आप अभी काम कर रहे हैं।"
+  },
+  "enabledLabel": {
+    "message": "चालू"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "डिफ़ॉल्ट समूह"
+  },
+  "noGroup": {
+    "message": "कोई समूह नहीं"
+  },
+  "groupsInWindowHeading": {
+    "message": "इस विंडो के समूह"
+  },
+  "noGroupsInWindow": {
+    "message": "इस विंडो में कोई टैब समूह नहीं है।"
+  },
+  "setAsDefault": {
+    "message": "डिफ़ॉल्ट के रूप में सेट करें"
+  },
+  "isDefault": {
+    "message": "डिफ़ॉल्ट"
+  },
+  "untitledGroup": {
+    "message": "(बिना नाम)"
+  },
+  "openOptions": {
+    "message": "सेटिंग"
+  },
+  "optionsTitle": {
+    "message": "डिफ़ॉल्ट टैब समूह – सेटिंग"
+  },
+  "openGroupsHeading": {
+    "message": "खुले समूह"
+  },
+  "noOpenGroups": {
+    "message": "कोई टैब समूह खुला नहीं है।"
+  },
+  "manualHeading": {
+    "message": "मैन्युअल रूप से सेट करें"
+  },
+  "groupNameLabel": {
+    "message": "समूह का नाम"
+  },
+  "groupNamePlaceholder": {
+    "message": "जैसे काम"
+  },
+  "groupColorLabel": {
+    "message": "समूह का रंग"
+  },
+  "save": {
+    "message": "सहेजें"
+  },
+  "howItWorksHeading": {
+    "message": "यह कैसे काम करता है"
+  },
+  "help1": {
+    "message": "नया टैब (Ctrl+T, + बटन) सक्रिय टैब के समूह में जुड़ता है; अगर सक्रिय टैब किसी समूह में नहीं है, तो डिफ़ॉल्ट समूह में जाता है।"
+  },
+  "help2": {
+    "message": "नए टैब में खोले गए लिंक और “दाईं ओर नया टैब” उसी समूह में रहते हैं जिसमें वह टैब है जिससे उन्हें खोला गया था।"
+  },
+  "help3": {
+    "message": "दूसरे प्रोग्राम से खोले गए लिंक डिफ़ॉल्ट समूह में जाते हैं।"
+  },
+  "help4": {
+    "message": "पेज या एक्सटेंशन आइकन पर राइट-क्लिक करके भी डिफ़ॉल्ट समूह सेट किया जा सकता है।"
+  },
+  "help5": {
+    "message": "डिफ़ॉल्ट समूह को उसके नाम और रंग से पहचाना जाता है। अगर वह किसी विंडो में नहीं है, तो वहां बना दिया जाता है।"
+  },
+  "menuSetDefault": {
+    "message": "इस टैब के समूह को डिफ़ॉल्ट बनाएं"
+  },
+  "noGroupSet": {
+    "message": "डिफ़ॉल्ट: कोई समूह नहीं"
+  },
+  "defaultGroupSet": {
+    "message": "डिफ़ॉल्ट समूह सेट हो गया"
+  },
+  "color_grey": {
+    "message": "स्लेटी"
+  },
+  "color_blue": {
+    "message": "नीला"
+  },
+  "color_red": {
+    "message": "लाल"
+  },
+  "color_yellow": {
+    "message": "पीला"
+  },
+  "color_green": {
+    "message": "हरा"
+  },
+  "color_pink": {
+    "message": "गुलाबी"
+  },
+  "color_purple": {
+    "message": "बैंगनी"
+  },
+  "color_cyan": {
+    "message": "सियान"
+  },
+  "color_orange": {
+    "message": "नारंगी"
+  }
+}

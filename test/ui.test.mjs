@@ -37,22 +37,24 @@ test('popup po polsku: lista grup, ustawianie domyślnej i włącznik', async ()
     const page = await openExtensionPage(ctx, 'popup/popup.html', windowId);
 
     assert.equal(await page.$eval('h1', (e) => e.textContent), 'Domyślna grupa kart');
-    assert.equal(await page.$eval('#current-default', (e) => e.textContent), 'Nie ustawiono');
-    await page.waitForFunction(() => document.querySelector('#groups li')?.textContent.includes('Praca'));
+    assert.equal(await page.$eval('#current-default', (e) => e.textContent), 'Brak grupy');
+    assert.equal(await page.$eval('#no-group-row .badge', (e) => e.textContent), 'Domyślna');
+    await page.waitForFunction(() => document.querySelector('#groups li:not(#no-group-row)')?.textContent.includes('Praca'));
 
-    const button = await page.$('#groups li button');
+    const button = await page.$('#groups li:not(#no-group-row) button');
     assert.equal(await button.evaluate((e) => e.textContent), 'Ustaw jako domyślną');
     await button.click();
     await waitFor(async () => (await settings(ctx)).defaultGroup);
     assert.deepEqual((await settings(ctx)).defaultGroup, { title: 'Praca', color: 'red' });
-    await page.waitForFunction(() => document.querySelector('#groups li .badge')?.textContent === 'Domyślna');
+    await page.waitForFunction(() => document.querySelector('#groups li:not(#no-group-row) .badge')?.textContent === 'Domyślna');
 
     await page.click('.switch');
     await waitFor(async () => (await settings(ctx)).enabled === false);
     assert.equal(await waitFor(() => inSW(ctx.sw, () => chrome.action.getBadgeText({}))), 'OFF');
 
-    await page.click('#clear');
+    await page.click('#no-group-row button');
     await waitFor(async () => (await settings(ctx)).defaultGroup === null);
+    await page.waitForFunction(() => document.querySelector('#current-default').textContent === 'Brak grupy');
   });
 });
 

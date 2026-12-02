@@ -1,4 +1,7 @@
 {
+  "htmlLang": {
+    "message": "pl"
+  },
   "extName": {
     "message": "Domyślna grupa kart"
   },
@@ -17,11 +20,8 @@
   "defaultGroupHeading": {
     "message": "Grupa domyślna"
   },
-  "noDefaultGroup": {
-    "message": "Nie ustawiono"
-  },
-  "clearDefault": {
-    "message": "Wyczyść"
+  "noGroup": {
+    "message": "Brak grupy"
   },
   "groupsInWindowHeading": {
     "message": "Grupy w tym oknie"
@@ -69,25 +69,25 @@
     "message": "Jak to działa"
   },
   "help1": {
-    "message": "Grupa domyślna jest rozpoznawana po nazwie i kolorze. Jeśli nie ma jej w oknie, zostanie tam utworzona."
-  },
-  "help2": {
     "message": "Nowa karta (Ctrl+T, przycisk +) trafia do grupy aktywnej karty; jeśli aktywna karta nie jest w grupie – do grupy domyślnej."
   },
+  "help2": {
+    "message": "Linki otwarte w nowej karcie i „Nowa karta po prawej” zostają w tej samej grupie co karta, z której ich użyto."
+  },
   "help3": {
-    "message": "Linki otwarte w nowej karcie i „Nowa karta po prawej” zostają tam, gdzie karta, z której ich użyto – w tej samej grupie albo bez grupy."
+    "message": "Linki otwarte z innych programów trafiają do grupy domyślnej."
   },
   "help4": {
-    "message": "Linki otwarte z innych programów trafiają do grupy domyślnej. Przywrócone karty i sesje oraz pusta karta tworzona po zwinięciu wszystkich grup zostają bez zmian."
+    "message": "Grupę domyślną możesz też ustawić prawym przyciskiem myszy na stronie lub na ikonie rozszerzenia."
   },
   "help5": {
-    "message": "Grupę domyślną możesz też ustawić prawym przyciskiem myszy na stronie lub na ikonie rozszerzenia."
+    "message": "Grupa domyślna jest rozpoznawana po nazwie i kolorze. Jeśli nie ma jej w oknie, zostanie tam utworzona."
   },
   "menuSetDefault": {
     "message": "Ustaw grupę tej karty jako domyślną"
   },
-  "tabNotInGroup": {
-    "message": "Ta karta nie należy do żadnej grupy"
+  "noGroupSet": {
+    "message": "Domyślnie: brak grupy"
   },
   "defaultGroupSet": {
     "message": "Ustawiono grupę domyślną"

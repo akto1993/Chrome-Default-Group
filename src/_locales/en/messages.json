@@ -1,4 +1,7 @@
 {
+  "htmlLang": {
+    "message": "en"
+  },
   "extName": {
     "message": "Default Tab Group"
   },
@@ -17,11 +20,8 @@
   "defaultGroupHeading": {
     "message": "Default group"
   },
-  "noDefaultGroup": {
-    "message": "Not set"
-  },
-  "clearDefault": {
-    "message": "Clear"
+  "noGroup": {
+    "message": "No group"
   },
   "groupsInWindowHeading": {
     "message": "Groups in this window"
@@ -69,25 +69,25 @@
     "message": "How it works"
   },
   "help1": {
-    "message": "The default group is recognised by its name and colour. If it does not exist in a window, it is created there."
-  },
-  "help2": {
     "message": "A new tab (Ctrl+T, the + button) joins the group of the active tab; if the active tab is not in a group, it goes to the default group."
   },
+  "help2": {
+    "message": "Links opened in a new tab and “New tab to the right” stay in the same group as the tab they were opened from."
+  },
   "help3": {
-    "message": "Links opened in a new tab and “New tab to the right” stay where the source tab is – in the same group or without a group."
+    "message": "Links opened from other applications go to the default group."
   },
   "help4": {
-    "message": "Links opened from other applications go to the default group. Restored tabs and sessions, and the empty tab created after collapsing all groups, are left as they are."
+    "message": "You can also set the default group by right-clicking a page or the extension icon."
   },
   "help5": {
-    "message": "You can also set the default group by right-clicking a page or the extension icon."
+    "message": "The default group is recognised by its name and colour. If it does not exist in a window, it is created there."
   },
   "menuSetDefault": {
     "message": "Set this tab's group as default"
   },
-  "tabNotInGroup": {
-    "message": "This tab is not in a group"
+  "noGroupSet": {
+    "message": "Default: no group"
   },
   "defaultGroupSet": {
     "message": "Default group set"

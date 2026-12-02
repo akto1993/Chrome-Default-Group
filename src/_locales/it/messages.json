@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "it"
+  },
+  "extName": {
+    "message": "Gruppo di schede predefinito"
+  },
+  "extShortName": {
+    "message": "Gruppo di schede predefinito"
+  },
+  "extDescription": {
+    "message": "Aggiunge le nuove schede a un gruppo predefinito o al gruppo in cui stai lavorando."
+  },
+  "enabledLabel": {
+    "message": "Attivo"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "Gruppo predefinito"
+  },
+  "noGroup": {
+    "message": "Nessun gruppo"
+  },
+  "groupsInWindowHeading": {
+    "message": "Gruppi in questa finestra"
+  },
+  "noGroupsInWindow": {
+    "message": "In questa finestra non ci sono gruppi di schede."
+  },
+  "setAsDefault": {
+    "message": "Imposta come predefinito"
+  },
+  "isDefault": {
+    "message": "Predefinito"
+  },
+  "untitledGroup": {
+    "message": "(senza nome)"
+  },
+  "openOptions": {
+    "message": "Impostazioni"
+  },
+  "optionsTitle": {
+    "message": "Gruppo di schede predefinito – impostazioni"
+  },
+  "openGroupsHeading": {
+    "message": "Gruppi aperti"
+  },
+  "noOpenGroups": {
+    "message": "Non ci sono gruppi di schede aperti."
+  },
+  "manualHeading": {
+    "message": "Imposta manualmente"
+  },
+  "groupNameLabel": {
+    "message": "Nome del gruppo"
+  },
+  "groupNamePlaceholder": {
+    "message": "es. Lavoro"
+  },
+  "groupColorLabel": {
+    "message": "Colore del gruppo"
+  },
+  "save": {
+    "message": "Salva"
+  },
+  "howItWorksHeading": {
+    "message": "Come funziona"
+  },
+  "help1": {
+    "message": "Una nuova scheda (Ctrl+T, pulsante +) entra nel gruppo della scheda attiva; se la scheda attiva non è in un gruppo, va nel gruppo predefinito."
+  },
+  "help2": {
+    "message": "I link aperti in una nuova scheda e «Nuova scheda a destra» restano nello stesso gruppo della scheda da cui sono stati aperti."
+  },
+  "help3": {
+    "message": "I link aperti da altri programmi vanno nel gruppo predefinito."
+  },
+  "help4": {
+    "message": "Puoi impostare il gruppo predefinito anche facendo clic con il tasto destro sulla pagina o sull'icona dell'estensione."
+  },
+  "help5": {
+    "message": "Il gruppo predefinito viene riconosciuto dal nome e dal colore. Se non esiste in una finestra, viene creato lì."
+  },
+  "menuSetDefault": {
+    "message": "Imposta il gruppo di questa scheda come predefinito"
+  },
+  "noGroupSet": {
+    "message": "Predefinito: nessun gruppo"
+  },
+  "defaultGroupSet": {
+    "message": "Gruppo predefinito impostato"
+  },
+  "color_grey": {
+    "message": "Grigio"
+  },
+  "color_blue": {
+    "message": "Blu"
+  },
+  "color_red": {
+    "message": "Rosso"
+  },
+  "color_yellow": {
+    "message": "Giallo"
+  },
+  "color_green": {
+    "message": "Verde"
+  },
+  "color_pink": {
+    "message": "Rosa"
+  },
+  "color_purple": {
+    "message": "Viola"
+  },
+  "color_cyan": {
+    "message": "Ciano"
+  },
+  "color_orange": {
+    "message": "Arancione"
+  }
+}

@@ -258,8 +258,11 @@ chrome.runtime.onStartup.addListener(createMenus);
 chrome.contextMenus.onClicked.addListener(async (info, tab) => {
   if (info.menuItemId !== MENU_SET_DEFAULT) return;
   const target = tab ?? (await chrome.tabs.query({ active: true, lastFocusedWindow: true }))[0];
-  if (!target || target.groupId === NO_GROUP) {
-    flashBadge('!', '#d93025', chrome.i18n.getMessage('tabNotInGroup'));
+  if (!target) return;
+  // Karta bez grupy ustawia „Brak grupy” jako grupę domyślną.
+  if (target.groupId === NO_GROUP) {
+    await setDefaultGroup(null);
+    flashBadge('✓', '#1e8e3e', chrome.i18n.getMessage('noGroupSet'));
     return;
   }
   const group = await chrome.tabGroups.get(target.groupId);

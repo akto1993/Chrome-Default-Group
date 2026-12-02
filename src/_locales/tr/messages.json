@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "tr"
+  },
+  "extName": {
+    "message": "Varsayılan Sekme Grubu"
+  },
+  "extShortName": {
+    "message": "Varsayılan Sekme Grubu"
+  },
+  "extDescription": {
+    "message": "Yeni sekmeleri varsayılan bir gruba ya da şu anda çalıştığınız gruba ekler."
+  },
+  "enabledLabel": {
+    "message": "Etkin"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "Varsayılan grup"
+  },
+  "noGroup": {
+    "message": "Grup yok"
+  },
+  "groupsInWindowHeading": {
+    "message": "Bu penceredeki gruplar"
+  },
+  "noGroupsInWindow": {
+    "message": "Bu pencerede sekme grubu yok."
+  },
+  "setAsDefault": {
+    "message": "Varsayılan yap"
+  },
+  "isDefault": {
+    "message": "Varsayılan"
+  },
+  "untitledGroup": {
+    "message": "(adsız)"
+  },
+  "openOptions": {
+    "message": "Ayarlar"
+  },
+  "optionsTitle": {
+    "message": "Varsayılan Sekme Grubu – ayarlar"
+  },
+  "openGroupsHeading": {
+    "message": "Açık gruplar"
+  },
+  "noOpenGroups": {
+    "message": "Açık sekme grubu yok."
+  },
+  "manualHeading": {
+    "message": "Elle ayarla"
+  },
+  "groupNameLabel": {
+    "message": "Grup adı"
+  },
+  "groupNamePlaceholder": {
+    "message": "ör. İş"
+  },
+  "groupColorLabel": {
+    "message": "Grup rengi"
+  },
+  "save": {
+    "message": "Kaydet"
+  },
+  "howItWorksHeading": {
+    "message": "Nasıl çalışır"
+  },
+  "help1": {
+    "message": "Yeni sekme (Ctrl+T, + düğmesi) etkin sekmenin grubuna eklenir; etkin sekme bir grupta değilse varsayılan gruba eklenir."
+  },
+  "help2": {
+    "message": "Yeni sekmede açılan bağlantılar ve “Sağa yeni sekme”, açıldıkları sekmeyle aynı grupta kalır."
+  },
+  "help3": {
+    "message": "Diğer programlardan açılan bağlantılar varsayılan gruba eklenir."
+  },
+  "help4": {
+    "message": "Varsayılan grubu sayfaya veya uzantı simgesine sağ tıklayarak da ayarlayabilirsiniz."
+  },
+  "help5": {
+    "message": "Varsayılan grup adı ve rengiyle tanınır. Bir pencerede yoksa orada oluşturulur."
+  },
+  "menuSetDefault": {
+    "message": "Bu sekmenin grubunu varsayılan yap"
+  },
+  "noGroupSet": {
+    "message": "Varsayılan: grup yok"
+  },
+  "defaultGroupSet": {
+    "message": "Varsayılan grup ayarlandı"
+  },
+  "color_grey": {
+    "message": "Gri"
+  },
+  "color_blue": {
+    "message": "Mavi"
+  },
+  "color_red": {
+    "message": "Kırmızı"
+  },
+  "color_yellow": {
+    "message": "Sarı"
+  },
+  "color_green": {
+    "message": "Yeşil"
+  },
+  "color_pink": {
+    "message": "Pembe"
+  },
+  "color_purple": {
+    "message": "Mor"
+  },
+  "color_cyan": {
+    "message": "Camgöbeği"
+  },
+  "color_orange": {
+    "message": "Turuncu"
+  }
+}

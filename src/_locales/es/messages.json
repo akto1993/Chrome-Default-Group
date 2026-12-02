@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "es"
+  },
+  "extName": {
+    "message": "Grupo de pestañas predeterminado"
+  },
+  "extShortName": {
+    "message": "Grupo de pestañas predeterminado"
+  },
+  "extDescription": {
+    "message": "Añade las pestañas nuevas a un grupo predeterminado o al grupo en el que estás trabajando."
+  },
+  "enabledLabel": {
+    "message": "Activado"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "Grupo predeterminado"
+  },
+  "noGroup": {
+    "message": "Sin grupo"
+  },
+  "groupsInWindowHeading": {
+    "message": "Grupos en esta ventana"
+  },
+  "noGroupsInWindow": {
+    "message": "No hay grupos de pestañas en esta ventana."
+  },
+  "setAsDefault": {
+    "message": "Establecer como predeterminado"
+  },
+  "isDefault": {
+    "message": "Predeterminado"
+  },
+  "untitledGroup": {
+    "message": "(sin nombre)"
+  },
+  "openOptions": {
+    "message": "Configuración"
+  },
+  "optionsTitle": {
+    "message": "Grupo de pestañas predeterminado – configuración"
+  },
+  "openGroupsHeading": {
+    "message": "Grupos abiertos"
+  },
+  "noOpenGroups": {
+    "message": "No hay grupos de pestañas abiertos."
+  },
+  "manualHeading": {
+    "message": "Definir manualmente"
+  },
+  "groupNameLabel": {
+    "message": "Nombre del grupo"
+  },
+  "groupNamePlaceholder": {
+    "message": "p. ej. Trabajo"
+  },
+  "groupColorLabel": {
+    "message": "Color del grupo"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "howItWorksHeading": {
+    "message": "Cómo funciona"
+  },
+  "help1": {
+    "message": "Una pestaña nueva (Ctrl+T, botón +) se une al grupo de la pestaña activa; si la pestaña activa no está en ningún grupo, va al grupo predeterminado."
+  },
+  "help2": {
+    "message": "Los enlaces abiertos en una pestaña nueva y «Nueva pestaña a la derecha» permanecen en el mismo grupo que la pestaña desde la que se abrieron."
+  },
+  "help3": {
+    "message": "Los enlaces abiertos desde otras aplicaciones van al grupo predeterminado."
+  },
+  "help4": {
+    "message": "También puedes establecer el grupo predeterminado haciendo clic derecho en la página o en el icono de la extensión."
+  },
+  "help5": {
+    "message": "El grupo predeterminado se reconoce por su nombre y color. Si no existe en una ventana, se crea allí."
+  },
+  "menuSetDefault": {
+    "message": "Establecer el grupo de esta pestaña como predeterminado"
+  },
+  "noGroupSet": {
+    "message": "Predeterminado: sin grupo"
+  },
+  "defaultGroupSet": {
+    "message": "Grupo predeterminado establecido"
+  },
+  "color_grey": {
+    "message": "Gris"
+  },
+  "color_blue": {
+    "message": "Azul"
+  },
+  "color_red": {
+    "message": "Rojo"
+  },
+  "color_yellow": {
+    "message": "Amarillo"
+  },
+  "color_green": {
+    "message": "Verde"
+  },
+  "color_pink": {
+    "message": "Rosa"
+  },
+  "color_purple": {
+    "message": "Morado"
+  },
+  "color_cyan": {
+    "message": "Cian"
+  },
+  "color_orange": {
+    "message": "Naranja"
+  }
+}

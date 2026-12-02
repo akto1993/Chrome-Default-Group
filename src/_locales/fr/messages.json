@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "fr"
+  },
+  "extName": {
+    "message": "Groupe d'onglets par défaut"
+  },
+  "extShortName": {
+    "message": "Groupe d'onglets par défaut"
+  },
+  "extDescription": {
+    "message": "Ajoute les nouveaux onglets à un groupe par défaut ou au groupe dans lequel vous travaillez."
+  },
+  "enabledLabel": {
+    "message": "Activé"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "Groupe par défaut"
+  },
+  "noGroup": {
+    "message": "Aucun groupe"
+  },
+  "groupsInWindowHeading": {
+    "message": "Groupes dans cette fenêtre"
+  },
+  "noGroupsInWindow": {
+    "message": "Cette fenêtre ne contient aucun groupe d'onglets."
+  },
+  "setAsDefault": {
+    "message": "Définir par défaut"
+  },
+  "isDefault": {
+    "message": "Par défaut"
+  },
+  "untitledGroup": {
+    "message": "(sans nom)"
+  },
+  "openOptions": {
+    "message": "Paramètres"
+  },
+  "optionsTitle": {
+    "message": "Groupe d'onglets par défaut – paramètres"
+  },
+  "openGroupsHeading": {
+    "message": "Groupes ouverts"
+  },
+  "noOpenGroups": {
+    "message": "Aucun groupe d'onglets ouvert."
+  },
+  "manualHeading": {
+    "message": "Définir manuellement"
+  },
+  "groupNameLabel": {
+    "message": "Nom du groupe"
+  },
+  "groupNamePlaceholder": {
+    "message": "ex. Travail"
+  },
+  "groupColorLabel": {
+    "message": "Couleur du groupe"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "howItWorksHeading": {
+    "message": "Fonctionnement"
+  },
+  "help1": {
+    "message": "Un nouvel onglet (Ctrl+T, bouton +) rejoint le groupe de l'onglet actif ; si l'onglet actif n'est dans aucun groupe, il va dans le groupe par défaut."
+  },
+  "help2": {
+    "message": "Les liens ouverts dans un nouvel onglet et « Nouvel onglet à droite » restent dans le même groupe que l'onglet d'origine."
+  },
+  "help3": {
+    "message": "Les liens ouverts depuis d'autres applications vont dans le groupe par défaut."
+  },
+  "help4": {
+    "message": "Vous pouvez aussi définir le groupe par défaut d'un clic droit sur la page ou sur l'icône de l'extension."
+  },
+  "help5": {
+    "message": "Le groupe par défaut est reconnu par son nom et sa couleur. S'il n'existe pas dans une fenêtre, il y est créé."
+  },
+  "menuSetDefault": {
+    "message": "Définir le groupe de cet onglet par défaut"
+  },
+  "noGroupSet": {
+    "message": "Par défaut : aucun groupe"
+  },
+  "defaultGroupSet": {
+    "message": "Groupe par défaut défini"
+  },
+  "color_grey": {
+    "message": "Gris"
+  },
+  "color_blue": {
+    "message": "Bleu"
+  },
+  "color_red": {
+    "message": "Rouge"
+  },
+  "color_yellow": {
+    "message": "Jaune"
+  },
+  "color_green": {
+    "message": "Vert"
+  },
+  "color_pink": {
+    "message": "Rose"
+  },
+  "color_purple": {
+    "message": "Violet"
+  },
+  "color_cyan": {
+    "message": "Cyan"
+  },
+  "color_orange": {
+    "message": "Orange"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "ko"
+  },
+  "extName": {
+    "message": "기본 탭 그룹"
+  },
+  "extShortName": {
+    "message": "기본 탭 그룹"
+  },
+  "extDescription": {
+    "message": "새 탭을 기본 그룹 또는 현재 작업 중인 그룹에 추가합니다."
+  },
+  "enabledLabel": {
+    "message": "사용"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "기본 그룹"
+  },
+  "noGroup": {
+    "message": "그룹 없음"
+  },
+  "groupsInWindowHeading": {
+    "message": "이 창의 그룹"
+  },
+  "noGroupsInWindow": {
+    "message": "이 창에 탭 그룹이 없습니다."
+  },
+  "setAsDefault": {
+    "message": "기본값으로 설정"
+  },
+  "isDefault": {
+    "message": "기본값"
+  },
+  "untitledGroup": {
+    "message": "(이름 없음)"
+  },
+  "openOptions": {
+    "message": "설정"
+  },
+  "optionsTitle": {
+    "message": "기본 탭 그룹 – 설정"
+  },
+  "openGroupsHeading": {
+    "message": "열린 그룹"
+  },
+  "noOpenGroups": {
+    "message": "열린 탭 그룹이 없습니다."
+  },
+  "manualHeading": {
+    "message": "직접 설정"
+  },
+  "groupNameLabel": {
+    "message": "그룹 이름"
+  },
+  "groupNamePlaceholder": {
+    "message": "예: 업무"
+  },
+  "groupColorLabel": {
+    "message": "그룹 색상"
+  },
+  "save": {
+    "message": "저장"
+  },
+  "howItWorksHeading": {
+    "message": "작동 방식"
+  },
+  "help1": {
+    "message": "새 탭(Ctrl+T, + 버튼)은 활성 탭의 그룹에 추가됩니다. 활성 탭이 그룹에 속하지 않으면 기본 그룹에 추가됩니다."
+  },
+  "help2": {
+    "message": "새 탭에서 연 링크와 '오른쪽에 새 탭'은 링크를 연 탭과 같은 그룹에 남습니다."
+  },
+  "help3": {
+    "message": "다른 프로그램에서 연 링크는 기본 그룹에 추가됩니다."
+  },
+  "help4": {
+    "message": "페이지나 확장 프로그램 아이콘을 마우스 오른쪽 버튼으로 클릭해 기본 그룹을 설정할 수도 있습니다."
+  },
+  "help5": {
+    "message": "기본 그룹은 이름과 색상으로 인식됩니다. 창에 없으면 그 창에 새로 만들어집니다."
+  },
+  "menuSetDefault": {
+    "message": "이 탭의 그룹을 기본값으로 설정"
+  },
+  "noGroupSet": {
+    "message": "기본값: 그룹 없음"
+  },
+  "defaultGroupSet": {
+    "message": "기본 그룹이 설정되었습니다"
+  },
+  "color_grey": {
+    "message": "회색"
+  },
+  "color_blue": {
+    "message": "파란색"
+  },
+  "color_red": {
+    "message": "빨간색"
+  },
+  "color_yellow": {
+    "message": "노란색"
+  },
+  "color_green": {
+    "message": "초록색"
+  },
+  "color_pink": {
+    "message": "분홍색"
+  },
+  "color_purple": {
+    "message": "보라색"
+  },
+  "color_cyan": {
+    "message": "청록색"
+  },
+  "color_orange": {
+    "message": "주황색"
+  }
+}

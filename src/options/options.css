@@ -21,5 +21,6 @@ legend { padding: 0; margin-bottom: 6px; }
 .colors input:checked + .swatch { border-color: var(--bg); outline-color: var(--fg); }
 .colors input:focus-visible + .swatch { outline-color: var(--accent); }
 
-.help ul { margin: 0; padding-left: 18px; color: var(--muted); }
+.help ul { margin: 0; padding-inline-start: 18px; color: var(--muted); }
+.help ul + ul { margin-top: 12px; }
 .help li { margin-bottom: 4px; }

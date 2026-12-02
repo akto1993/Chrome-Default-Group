@@ -1,0 +1,122 @@
+{
+  "htmlLang": {
+    "message": "de"
+  },
+  "extName": {
+    "message": "Standard-Tabgruppe"
+  },
+  "extShortName": {
+    "message": "Standard-Tabgruppe"
+  },
+  "extDescription": {
+    "message": "Fügt neue Tabs einer Standardgruppe hinzu oder der Gruppe, in der Sie gerade arbeiten."
+  },
+  "enabledLabel": {
+    "message": "Aktiviert"
+  },
+  "badgeOff": {
+    "message": "OFF"
+  },
+  "defaultGroupHeading": {
+    "message": "Standardgruppe"
+  },
+  "noGroup": {
+    "message": "Keine Gruppe"
+  },
+  "groupsInWindowHeading": {
+    "message": "Gruppen in diesem Fenster"
+  },
+  "noGroupsInWindow": {
+    "message": "In diesem Fenster gibt es keine Tabgruppen."
+  },
+  "setAsDefault": {
+    "message": "Als Standard festlegen"
+  },
+  "isDefault": {
+    "message": "Standard"
+  },
+  "untitledGroup": {
+    "message": "(ohne Namen)"
+  },
+  "openOptions": {
+    "message": "Einstellungen"
+  },
+  "optionsTitle": {
+    "message": "Standard-Tabgruppe – Einstellungen"
+  },
+  "openGroupsHeading": {
+    "message": "Geöffnete Gruppen"
+  },
+  "noOpenGroups": {
+    "message": "Es sind keine Tabgruppen geöffnet."
+  },
+  "manualHeading": {
+    "message": "Manuell festlegen"
+  },
+  "groupNameLabel": {
+    "message": "Gruppenname"
+  },
+  "groupNamePlaceholder": {
+    "message": "z. B. Arbeit"
+  },
+  "groupColorLabel": {
+    "message": "Gruppenfarbe"
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "howItWorksHeading": {
+    "message": "So funktioniert es"
+  },
+  "help1": {
+    "message": "Ein neuer Tab (Strg+T, Schaltfläche +) kommt in die Gruppe des aktiven Tabs; ist der aktive Tab in keiner Gruppe, kommt er in die Standardgruppe."
+  },
+  "help2": {
+    "message": "Links, die in einem neuen Tab geöffnet werden, und „Neuer Tab rechts“ bleiben in derselben Gruppe wie der Tab, aus dem sie geöffnet wurden."
+  },
+  "help3": {
+    "message": "Links aus anderen Programmen kommen in die Standardgruppe."
+  },
+  "help4": {
+    "message": "Die Standardgruppe lässt sich auch per Rechtsklick auf die Seite oder auf das Erweiterungssymbol festlegen."
+  },
+  "help5": {
+    "message": "Die Standardgruppe wird an Name und Farbe erkannt. Gibt es sie in einem Fenster nicht, wird sie dort erstellt."
+  },
+  "menuSetDefault": {
+    "message": "Gruppe dieses Tabs als Standard festlegen"
+  },
+  "noGroupSet": {
+    "message": "Standard: keine Gruppe"
+  },
+  "defaultGroupSet": {
+    "message": "Standardgruppe festgelegt"
+  },
+  "color_grey": {
+    "message": "Grau"
+  },
+  "color_blue": {
+    "message": "Blau"
+  },
+  "color_red": {
+    "message": "Rot"
+  },
+  "color_yellow": {
+    "message": "Gelb"
+  },
+  "color_green": {
+    "message": "Grün"
+  },
+  "color_pink": {
+    "message": "Pink"
+  },
+  "color_purple": {
+    "message": "Lila"
+  },
+  "color_cyan": {
+    "message": "Cyan"
+  },
+  "color_orange": {
+    "message": "Orange"
+  }
+}

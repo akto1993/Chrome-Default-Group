@@ -1,5 +1,5 @@
-import { COLORS, getSettings, setEnabled, setDefaultGroup, groupMatches } from '../common/settings.js';
-import { applyI18n, groupChip, colorName, COLOR_HEX, t } from '../common/ui.js';
+import { COLORS, getSettings, setEnabled, setDefaultGroup } from '../common/settings.js';
+import { applyI18n, currentDefaultChip, defaultGroupRows, colorName, COLOR_HEX } from '../common/ui.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -39,26 +39,10 @@ async function render() {
   const settings = await getSettings();
   $('enabled').checked = settings.enabled;
 
-  $('current-default').replaceChildren(settings.defaultGroup
-    ? groupChip(settings.defaultGroup)
-    : Object.assign(document.createElement('span'), { className: 'muted', textContent: t('noDefaultGroup') }));
-  $('clear').hidden = !settings.defaultGroup;
+  $('current-default').replaceChildren(currentDefaultChip(settings.defaultGroup));
 
   const groups = await openGroups();
-  $('groups').replaceChildren(...groups.map((group) => {
-    const li = document.createElement('li');
-    li.append(groupChip(group));
-    if (groupMatches(group, settings.defaultGroup)) {
-      li.classList.add('is-default');
-      li.append(Object.assign(document.createElement('span'), { className: 'badge', textContent: t('isDefault') }));
-    } else {
-      const button = document.createElement('button');
-      button.textContent = t('setAsDefault');
-      button.addEventListener('click', () => setDefaultGroup({ title: group.title, color: group.color }));
-      li.append(button);
-    }
-    return li;
-  }));
+  $('groups').replaceChildren(...defaultGroupRows(groups, settings.defaultGroup, setDefaultGroup));
   $('no-groups').hidden = groups.length > 0;
 }
 
@@ -75,7 +59,6 @@ buildColorPicker();
 fillFormFromSettings();
 
 $('enabled').addEventListener('change', (e) => setEnabled(e.target.checked));
-$('clear').addEventListener('click', () => setDefaultGroup(null));
 $('manual').addEventListener('submit', async (e) => {
   e.preventDefault();
   const color = document.querySelector('input[name="color"]:checked')?.value;
